@@ -68,8 +68,14 @@ before building the request (links in `references/models.md`) — fields change.
    requests are refunded, but a retry is a new charge: report and let the user decide.
 5. **Wait and save** to the folder the user named, else `./higgsfield-output/`. Output
    URLs expire after about 7 days, so always download.
-6. **Deliver**: show images with Read, give file paths and what it cost, and one suggestion
-   for the next iteration. No JSON or request IDs in chat.
+6. **Let the user pick.** Never choose the winners yourself. Show every option the user
+   paid for, numbered and grouped by what each batch is for (one labelled contact sheet
+   per batch, sent to the user, not only read by you). You may mark a recommendation,
+   labelled as yours. Don't place, rename, commit or keep any image as "the" pick, and
+   don't delete the raw outputs, until the user has chosen. If they ask to see a past
+   round, `wait` on its request IDs re-downloads it free while the URLs last (~7 days).
+7. **Deliver** the picked ones: file paths and what it cost, and one suggestion for the
+   next iteration. No JSON or request IDs in chat.
 
 Terminal statuses: `completed`, `failed` (refunded), `nsfw` (moderation, refunded — rephrase,
 don't resubmit the same prompt), `canceled` (refunded).
