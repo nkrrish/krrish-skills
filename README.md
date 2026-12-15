@@ -4,7 +4,7 @@
 [![licence: GPL-3.0](https://img.shields.io/badge/licence-GPL--3.0-blue.svg)](LICENSE)
 
 Skills for [Claude Code](https://claude.com/claude-code) that verify their own output: logo
-design, a project todo board, and Higgsfield API image and video generation.
+design, a project todo board, Higgsfield API image and video generation, and video scripting.
 
 Most skills tell a model what to do and hope. These ship the tooling to check whether it
 worked — and fail loudly when it didn't.
@@ -14,6 +14,7 @@ worked — and fail loudly when it didn't.
 /plugin install branding@krrish-skills
 /plugin install planning@krrish-skills
 /plugin install media@krrish-skills
+/plugin install video@krrish-skills
 ```
 
 Install only what you need. Each enabled skill costs context permanently, so they are split
@@ -135,6 +136,20 @@ Prices on your account (Higgsfield estimates, nothing is charged):
   macOS Keychain (or a mode-600 file on Linux), then verifies it with a free call.
 
 Full guide: [plugins/media/README.md](plugins/media/README.md). Requires `python3` and `curl`.
+
+## video — hooks, packaging and channel strategy
+
+Scripts and strategy for Reels, Shorts and long-form YouTube, built from seven creator reels
+and two long YouTube trainings. `video-storytelling` writes openers with the Triple Hook
+(context, lean, contrarian snapback) and bodies as chained Dopamine Loops. `short-form-video`
+adds 9:16 safe zones, five versions per video through trial reels, and a table of what really
+matters, what doesn't and what hurts your account. `youtube-long-form` takes one video from a
+demand check (outliers, a demand map) through proven title and thumbnail formats and a
+Promise-Proof-Plan opening to a CTA that gives. `youtube-channel-strategy` covers positioning,
+format, brand, metrics by goal and sponsor pricing.
+
+Unlike the other plugins, this one ships checklists and labelled output formats rather than
+measuring tools. Full guide and sources: [plugins/video/README.md](plugins/video/README.md).
 
 ---
 

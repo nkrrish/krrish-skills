@@ -1,0 +1,23 @@
+{
+  "name": "video",
+  "version": "1.0.0",
+  "description": "Script, package and grow video: hooks (Triple Hook), story loops (Dopamine Loop), demand research with outliers, title and thumbnail formats, Promise-Proof-Plan openings, 9:16 safe zones, trial-reel testing, posting rules, and channel strategy (positioning, brand, metrics, sponsors) for Reels, Shorts and long-form YouTube.",
+  "author": {
+    "name": "Krishna",
+    "url": "https://github.com/nkrrish"
+  },
+  "license": "GPL-3.0-or-later",
+  "keywords": [
+    "video",
+    "hooks",
+    "storytelling",
+    "reels",
+    "youtube-shorts",
+    "youtube",
+    "scriptwriting",
+    "content-strategy",
+    "thumbnails",
+    "titles",
+    "channel-strategy"
+  ]
+}

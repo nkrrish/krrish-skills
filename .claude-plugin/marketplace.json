@@ -24,6 +24,12 @@
       "description": "Generate images and videos with the Higgsfield Open API on your own key: realistic creator photos, product shoots, UGC video. Quotes your account's real price before every spend and asks before anything is charged. Unofficial.",
       "source": "./plugins/media",
       "category": "creative"
+    },
+    {
+      "name": "video",
+      "description": "Script, package and grow video: Triple Hook openers, Dopamine Loop stories, demand research with outliers, proven title and thumbnail formats, Promise-Proof-Plan intros, 9:16 safe zones, trial reels, channel positioning, brand and sponsor pricing for Reels, Shorts and long-form YouTube.",
+      "source": "./plugins/video",
+      "category": "creative"
     }
   ]
 }

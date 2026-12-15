@@ -7,6 +7,16 @@ claude plugin marketplace update krrish-skills
 claude plugin update <plugin>@krrish-skills   # restart required
 ```
 
+## video 1.0.0
+
+- New plugin with four skills: `video-storytelling` (Triple Hook, Dopamine Loop, Illusion
+  of Novelty), `short-form-video` (Reels, Shorts, TikTok: script, 9:16 safe zones, trial
+  reels, posting rules), `youtube-long-form` (demand research, title and thumbnail formats,
+  Promise-Proof-Plan openings, CTAs, doubling down from data) and `youtube-channel-strategy`
+  (positioning, format, brand, metrics by goal, sponsors).
+- Decoded from seven creator reels and two YouTube trainings, listed with links in
+  `plugins/video/README.md`.
+
 ## branding 1.2.4
 
 - The shortlist's in-use mockups now fit any product. Every visible string (nav, main item,
