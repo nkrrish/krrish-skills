@@ -4,7 +4,7 @@
 [![licence: GPL-3.0](https://img.shields.io/badge/licence-GPL--3.0-blue.svg)](LICENSE)
 
 Skills for [Claude Code](https://claude.com/claude-code) that verify their own output: logo
-design, a project todo board, Higgsfield API image and video generation, and video scripting.
+design, a project todo board, Higgsfield API image and video generation, sound for video, and video scripting.
 
 Most skills tell a model what to do and hope. These ship the tooling to check whether it
 worked — and fail loudly when it didn't.
@@ -137,6 +137,18 @@ Prices on your account (Higgsfield estimates, nothing is charged):
 
 Full guide: [plugins/media/README.md](plugins/media/README.md). Requires `python3` and `curl`.
 
+### video-sound: sound effects that match the picture
+
+Claude can't hear, so it picks `whoosh.mp3` by its name, and the file turns out to be a bubble
+pop. `video-sound` finds free CC0 sounds (Openverse, no key), ranks them with a local listening
+model, places them on the exact frame under the voice, and checks what the finished export
+actually sounds like. It works for Reels, Shorts, YouTube and unattended routines.
+
+The listening is done by [Earshot](https://github.com/Leonxlnx/earshot) and the placement in
+finished videos by [Real SFX](https://github.com/Clipwing/skills/tree/main/skills/real-sfx).
+Both are separate free projects. They aren't bundled: `check_tools.py` says which are missing
+and how to get them.
+
 ## creator — hooks, packaging and channel strategy
 
 Scripts and strategy for Reels, Shorts and long-form YouTube, built from fifteen creator reels
@@ -190,7 +202,9 @@ published page.
 
 For `media`, it runs 45 tool calls through the guard hook — every paid call, key read and
 chained-command trick must prompt, and free polling must not — and checks that `hf.sh` stops
-before touching the network when there's no key, bad JSON or a malformed request ID.
+before touching the network when there's no key, bad JSON or a malformed request ID. For
+`video-sound`, it checks offline that only short CC0 sounds are ever kept and that a missing tool
+is reported, not skipped.
 
 Where the `claude` CLI is available the suite also runs `claude plugin validate` on the
 marketplace and each plugin; it skips that step where the CLI is absent.

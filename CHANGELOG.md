@@ -7,6 +7,19 @@ claude plugin marketplace update krrish-skills
 claude plugin update <plugin>@krrish-skills   # restart required
 ```
 
+## creator 1.2.0
+
+- `short-form-video` and `youtube-long-form` have a short sound step that hands over to
+  `media:video-sound`.
+
+## media 1.1.0
+
+- New skill `video-sound`: sound effects for Reels, Shorts and YouTube. Finds CC0 sounds on
+  Openverse, picks them by listening (Earshot) instead of by file name, places them on the frame
+  (the project's own tracks, Real SFX, or plain ffmpeg) and checks the finished export. Has rules
+  for scheduled routines that run with nobody watching.
+- Earshot and Real SFX are linked, not bundled. `check_tools.py` reports which are installed.
+
 ## creator 1.1.0 (was `video`)
 
 - The `video` plugin is now called `creator`; the four skill names are unchanged. The

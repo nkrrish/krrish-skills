@@ -14,6 +14,9 @@ The skills mention each other, but each one also works alone. They ship checklis
 output formats, not measuring tools: every script comes back with each line labelled by the
 step it serves, so a missing step is visible.
 
+For sound effects, the two format skills hand over to `video-sound` in the
+[media plugin](../media/README.md#video-sound), if you have it installed.
+
 ## Install
 
 ```bash

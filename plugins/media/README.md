@@ -1,4 +1,7 @@
-# media — Higgsfield API skill for Claude Code
+# media — Higgsfield API and video sound skills for Claude Code
+
+Two skills: `higgsfield` makes images and video (most of this page), and
+[`video-sound`](#video-sound) adds sound effects to any video, free.
 
 Make realistic creator photos, product shoots and UGC videos from a Claude Code chat,
 using **your own** key for the [Open Higgsfield API](https://docs.higgsfield.ai) — Soul 2,
@@ -28,6 +31,7 @@ claude  Soul 2 · 1 image · 9:16 · 720p — $0.003 on your account. Go ahead? 
 - [What it costs](#what-it-costs)
 - [How your money and key are protected](#how-your-money-and-key-are-protected)
 - [Commands](#commands)
+- [Video sound](#video-sound)
 - [Troubleshooting](#troubleshooting)
 - [Licence and credits](#licence-and-credits)
 
@@ -143,6 +147,28 @@ The skill runs these for you; they're listed so you know what each prompt means.
 | `hf.sh get <endpoint>` | free | — |
 | `hf.sh cancel <request_id>` | refunded | yes |
 
+## Video sound
+
+Ask *"add sound effects to this reel"* or *"the sounds in this video feel wrong"*. The skill:
+
+1. lists the moments that deserve a sound, and leaves the rest silent;
+2. finds three short CC0 candidates for each on Openverse (no key or account);
+3. ranks them by listening, with [Earshot](https://github.com/Leonxlnx/earshot), which runs on
+   your computer;
+4. places them in your project, or in a finished MP4 with
+   [Real SFX](https://github.com/Clipwing/skills/tree/main/skills/real-sfx), keeping the voice
+   on top;
+5. listens to the export, and hands you `credits.txt` and the few seconds worth checking.
+
+It never spends money. Earshot (about 2.2 GB of models) and Real SFX are separate projects by
+other people and aren't bundled. To see what you have and what's missing:
+
+```bash
+python3 skills/video-sound/scripts/check_tools.py
+```
+
+Install steps: [setup.md](skills/video-sound/references/setup.md).
+
 ## Troubleshooting
 
 | Problem | Fix |
@@ -164,3 +190,5 @@ are adapted from [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills)
 (MIT, © 2026 Higgsfield AI), rewritten for the Open API. Their notice is in
 [NOTICE](../../NOTICE). The helper script, guard, video pipeline and Soul ID guide are
 original.
+
+`video-sound` is original. It points to Earshot and Real SFX but contains none of their code.

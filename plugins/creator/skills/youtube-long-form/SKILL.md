@@ -86,6 +86,7 @@ A viewer sees about 20 videos and clicks one. The title and thumbnail make one p
 - **No dead-end lines.** In scripted parts, each line answers one question and opens the next *(adapted)*.
 - **Proof on screen** for every claim.
 - **Edits must earn their place.** A visual that doesn't clarify, prove or help the viewer follow is just movement. Don't chase every retention dip. "Don't be boring, but don't be insulting."
+- **Sound earns its place too.** Effects only for things the viewer sees happen, always under the voice, and silence where nothing happens. Use the `media:video-sound` skill if it is installed (`/plugin install media@krrish-skills`): it finds free CC0 sounds, checks them with a local listening model instead of trusting file names, and checks the export.
 - **Script only what needs it.** Script entertainment-style talking heads, where open loops and transitions decide retention. Give screen recordings, challenges and expert explainers a sharp structure instead of a word-for-word script.
 - **Copy structure, not just titles.** "I made 300 YouTube videos and learned this" worked because of its 20–40 point body.
 - **Plan Shorts before filming.** Build in setups and payoffs under a minute that can be clipped. A long video can't simply be chopped into Shorts afterwards.
@@ -156,6 +157,7 @@ AFTER PUBLISH     what to check, and the double-down hypothesis
 - [ ] Every section is a loop; every transition re-hooks; best point last
 - [ ] The second line has a gap and an anchor; every stake and number is true
 - [ ] Every claim has proof on screen; no decorative edits
+- [ ] Effects match the picture and stay under the voice
 - [ ] Shorts moments planned before filming
 - [ ] CTA gives, and comes after the value
 - [ ] No decisions driven by upload time, hashtags, sub count or paid boosts
