@@ -97,6 +97,10 @@ Keeping visuals in these zones makes content look more professional. Fancy editi
 - **Proof strip:** a row of 3–5 example thumbnails with their view counts above your head. Enlarge each one as you mention it.
 - **Level-up label:** for "same thing, better each time" videos, keep the shot fixed and change only the label above ("basic hook" → "+ bold claim" → "+ proof").
 
+## 2b. Sound
+
+Voice first, effects second, music last. Give a sound only to things the viewer sees happen (a cut that travels, a number that locks, a tap), and leave the rest silent. File names lie, so don't pick effects by name: use the `media:video-sound` skill if it is installed (`/plugin install media@krrish-skills`). It finds free CC0 sounds, checks each one with a local listening model, places it on the frame and checks the export. Without it, ask the user to listen to the effects before posting.
+
 ## 3. Versions and testing
 
 1. Make **5 versions** of each short. Default: the same body with 5 different hooks, which can be the 5 hook options from the script. After a winner appears, test smaller changes one at a time: a ladder step, the text hook alone, the second line, the length.
@@ -167,6 +171,7 @@ USER TO SUPPLY: facts, numbers and proof still missing
 - [ ] Every number and claim is true, and on-screen text keeps its qualifiers ("most of my clients", "about")
 - [ ] Payoff answers the hook's question
 - [ ] All text between 14% and 65% from the top; nothing at the right edge or bottom
+- [ ] Every effect matches something on screen, was listened to or checked by `video-sound`, and never covers the voice
 - [ ] One E is obvious
 - [ ] CTA after the value
 - [ ] 5 versions planned; at most 5 specific hashtags, no boosting a weak video, no waiting for the "right" time

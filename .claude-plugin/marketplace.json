@@ -21,7 +21,7 @@
     },
     {
       "name": "media",
-      "description": "Generate images and videos with the Higgsfield Open API on your own key: realistic creator photos, product shoots, UGC video. Quotes your account's real price before every spend and asks before anything is charged. Unofficial.",
+      "description": "Generate images and videos with the Higgsfield Open API on your own key: realistic creator photos, product shoots, UGC video. Quotes your account's real price before every spend and asks before anything is charged (unofficial). Plus sound for any video: free CC0 effects picked by a local listening model instead of by file name.",
       "source": "./plugins/media",
       "category": "creative"
     },

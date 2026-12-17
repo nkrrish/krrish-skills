@@ -105,6 +105,31 @@ check "no subcommand prints usage"       2 bash "$HFS"
 rm -rf "$home"
 
 echo
+echo "== media: video-sound works offline =="
+VS="$ROOT/plugins/media/skills/video-sound/scripts"
+vs="$(mktemp -d)"
+check "keeps only short CC0 sounds"      0 python3 -B - "$VS" <<'PY'
+import sys
+sys.path.insert(0, sys.argv[1])
+from openverse_sfx import clean, fitting
+ok = {"id": "a", "license": "cc0", "duration": 900, "url": "https://x/a.mp3"}
+bad = [dict(ok, license="by-nc"), dict(ok, duration=9000), dict(ok, duration=None), dict(ok, url="file:///etc/passwd")]
+assert fitting([ok, *bad], 2) == [ok]
+assert clean("a | b\nc") == "a b c"
+PY
+mkdir -p "$vs/none" "$vs/all/bin" "$vs/all/.claude/skills/real-sfx/scripts"
+touch "$vs/all/.claude/skills/real-sfx/scripts/mix.py"
+printf '#!/bin/sh\necho "x"\n' > "$vs/all/bin/earshot"
+printf '#!/bin/sh\necho " .. volume A->A x"\necho " .. drawtext V->V x"\necho " .. rubberband A->A x"\n' > "$vs/all/bin/ffmpeg"
+chmod +x "$vs/all/bin/"*
+tools() { (cd "$1" && env -i HOME="$1" PATH="$1/bin:/usr/bin:/bin" python3 "$VS/check_tools.py"); }
+check "missing tools are reported"       1 tools "$vs/none"
+check "installed tools are found"        0 tools "$vs/all"
+check "check_tools rejects bad options"  2 python3 "$VS/check_tools.py" --nope
+check "openverse_sfx needs a query"      2 python3 "$VS/openverse_sfx.py"
+rm -rf "$vs"
+
+echo
 echo "== branding: brand-builder scripts work offline =="
 # No network here: names are generated, scored and rendered from a fixture; the domain
 # checker and handle probe are only asked for their usage.

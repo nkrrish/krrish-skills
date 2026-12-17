@@ -117,6 +117,11 @@ plugins/media/skills/higgsfield/
   "Higgsfield" is a trademark of Higgsfield AI. This plugin is not affiliated
   with, endorsed by or sponsored by Higgsfield AI.
 
+plugins/media/skills/video-sound/
+
+  Original work. The order find, listen, place, check was inspired by a reel by
+  Mark Pyvovarov. No code or text from Earshot or Real SFX is included.
+
 plugins/branding/skills/brand-builder/
 
   Original work. The light brand-card step (references/brand-cards.md) was
@@ -127,6 +132,16 @@ plugins/branding/skills/brand-builder/
 --------------------------------------------------------------------------------
 RUNTIME DEPENDENCIES (not distributed with this repository)
 --------------------------------------------------------------------------------
+
+  Earshot (Leonxlnx, MIT) and Real SFX (Clipwing) are tools used by video-sound.
+  They are not bundled: check_tools.py checks whether they are installed and
+  references/setup.md points to their sources.
+  https://github.com/Leonxlnx/earshot
+  https://github.com/Clipwing/skills
+
+  Openverse is searched at runtime by openverse_sfx.py.
+  Sounds it returns belong to their creators; only CC0 files are downloaded.
+  https://openverse.org
 
   canvas-design (Anthropic, Apache-2.0) and design-taste-frontend (Leonxlnx/taste-skill,
   MIT) are optional companion skills for brand-builder. They are not bundled: brand-builder
