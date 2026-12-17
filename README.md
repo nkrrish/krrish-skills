@@ -14,7 +14,7 @@ worked — and fail loudly when it didn't.
 /plugin install branding@krrish-skills
 /plugin install planning@krrish-skills
 /plugin install media@krrish-skills
-/plugin install video@krrish-skills
+/plugin install creator@krrish-skills
 ```
 
 Install only what you need. Each enabled skill costs context permanently, so they are split
@@ -137,19 +137,20 @@ Prices on your account (Higgsfield estimates, nothing is charged):
 
 Full guide: [plugins/media/README.md](plugins/media/README.md). Requires `python3` and `curl`.
 
-## video — hooks, packaging and channel strategy
+## creator — hooks, packaging and channel strategy
 
-Scripts and strategy for Reels, Shorts and long-form YouTube, built from seven creator reels
+Scripts and strategy for Reels, Shorts and long-form YouTube, built from fifteen creator reels
 and two long YouTube trainings. `video-storytelling` writes openers with the Triple Hook
-(context, lean, contrarian snapback) and bodies as chained Dopamine Loops. `short-form-video`
-adds 9:16 safe zones, five versions per video through trial reels, and a table of what really
-matters, what doesn't and what hurts your account. `youtube-long-form` takes one video from a
+(context, lean, contrarian snapback), picks from a library of hook templates, and writes bodies
+as Dopamine Loops with re-hooks. `short-form-video` adds 9:16 safe zones, five versions per video
+through trial reels, and a table of what matters for reach and what doesn't.
+`youtube-long-form` takes one video from a
 demand check (outliers, a demand map) through proven title and thumbnail formats and a
 Promise-Proof-Plan opening to a CTA that gives. `youtube-channel-strategy` covers positioning,
 format, brand, metrics by goal and sponsor pricing.
 
 Unlike the other plugins, this one ships checklists and labelled output formats rather than
-measuring tools. Full guide and sources: [plugins/video/README.md](plugins/video/README.md).
+measuring tools. Full guide and sources: [plugins/creator/README.md](plugins/creator/README.md).
 
 ---
 

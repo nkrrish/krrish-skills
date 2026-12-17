@@ -1,12 +1,12 @@
-# video — hooks, story loops and posting rules
+# creator — hooks, story loops and posting rules
 
-Four skills for videos that hold watch time, decoded from seven creator reels and two long
+Four skills for videos that hold watch time, decoded from fifteen creator reels and two long
 YouTube trainings on hooks, storytelling, packaging, posting and channel strategy.
 
 | Skill | Use it for |
 | --- | --- |
-| `video-storytelling` | Hooks (Triple Hook), story structure (Dopamine Loop), making boring topics feel new, keeping the packaging's promise. Platform-neutral core. |
-| `short-form-video` | Instagram Reels, YouTube Shorts, TikTok: script, 9:16 safe zones, trial reels, what to do and avoid when posting. |
+| `video-storytelling` | Hooks (Triple Hook, text/voice/picture alignment, the hook ladder), the second line, re-hooks, story structure (Dopamine Loop), making boring topics feel new, keeping the packaging's promise. Includes a hook library with templates and worked examples. Platform-neutral core. |
+| `short-form-video` | Instagram Reels, YouTube Shorts, TikTok: script, timing map, 9:16 safe zones, reading the retention graph, trial reels, what to do and avoid when posting. |
 | `youtube-long-form` | One 16:9 video from idea to next decision: demand research, title and thumbnail formats, Promise-Proof-Plan opening, sections as loops, CTAs that give, doubling down from data. |
 | `youtube-channel-strategy` | The channel as a whole: whether to start, positioning, format, brand, metrics by goal, sponsors and CPM pricing. |
 
@@ -18,13 +18,13 @@ step it serves, so a missing step is visible.
 
 ```bash
 /plugin marketplace add nkrrish/krrish-skills
-/plugin install video@krrish-skills
+/plugin install creator@krrish-skills
 ```
 
 Without the marketplace, copy the skill folders into `~/.claude/skills/`:
 
 ```bash
-cp -R plugins/video/skills/* ~/.claude/skills/
+cp -R plugins/creator/skills/* ~/.claude/skills/
 ```
 
 **Claude apps (claude.ai / desktop):** zip each skill folder on its own (the zip holds the
@@ -45,8 +45,19 @@ or paste a `SKILL.md` body into its system prompt or `AGENTS.md`.
 - Robert McKeaveney: 10 strategies, increasingly niche – https://www.instagram.com/share/I1bBgZKc-
 - Quinn Tests AI: Illusion of Novelty – https://www.instagram.com/share/FTgybuVIj
 - Robert McKeaveney: Really matters / doesn't matter / hurts – https://www.instagram.com/share/HV6dJp5XY
+- Kallaway: hourglass effect and re-hooks – https://www.instagram.com/share/FTVyUPE7j
+- Kallaway: hook alignment – https://www.instagram.com/share/EL_MnyJ57
+- Clement: YouTube title openers – https://www.instagram.com/share/L9CJOuGo3
+- Sudais: every line answers one question and opens one – https://www.instagram.com/share/FfoNKlSVt
+- Lace: pattern interrupt, curiosity gap, attention anchor – https://www.instagram.com/share/ERSwcUPBU
+- Seo Brothers: one hook in five strengths – https://www.instagram.com/share/EN5eM589M
+- Marie (mp__west): templates that win across niches – https://www.instagram.com/share/QHgw-CPWw
+- Adam Kelada: seven hooks – https://www.instagram.com/share/FSB_c1D57
 
-Studies the creators cite (Science, Neuron), platform claims (hashtags, paid promotion, the
-3-in-a-row momentum rule) and money figures (CPM ranges, manager fees) are reported as the
-creators stated them and were not independently verified. Lines marked *(adapted)* in `youtube-long-form` apply a short-form rule to long-form
-video; the reels do not state them for long-form.
+Where creators disagreed or a claim looked shaky, we checked it and recorded the decision in
+[EVIDENCE.md](EVIDENCE.md). The "where people leave → fix" tables are our own synthesis.
+
+Studies the creators cite (Science, Neuron), view counts and money figures (CPM ranges,
+manager fees) are reported as the creators stated them and were not independently verified.
+Lines marked *(adapted)* in `youtube-long-form` apply a short-form rule to long-form video; the
+reels do not state them for long-form.

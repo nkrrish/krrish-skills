@@ -26,10 +26,13 @@
       "category": "creative"
     },
     {
-      "name": "video",
-      "description": "Script, package and grow video: Triple Hook openers, Dopamine Loop stories, demand research with outliers, proven title and thumbnail formats, Promise-Proof-Plan intros, 9:16 safe zones, trial reels, channel positioning, brand and sponsor pricing for Reels, Shorts and long-form YouTube.",
-      "source": "./plugins/video",
+      "name": "creator",
+      "description": "Script, package and grow video: Triple Hook openers, a hook template library, re-hooks, Dopamine Loop stories, demand research with outliers, proven title and thumbnail formats, Promise-Proof-Plan intros, 9:16 safe zones, trial reels, channel positioning, brand and sponsor pricing for Reels, Shorts and long-form YouTube.",
+      "source": "./plugins/creator",
       "category": "creative"
     }
-  ]
+  ],
+  "renames": {
+    "video": "creator"
+  }
 }

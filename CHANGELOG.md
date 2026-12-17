@@ -7,6 +7,28 @@ claude plugin marketplace update krrish-skills
 claude plugin update <plugin>@krrish-skills   # restart required
 ```
 
+## creator 1.1.0 (was `video`)
+
+- The `video` plugin is now called `creator`; the four skill names are unchanged. The
+  marketplace carries a `renames` entry that moves your settings to the new name. If you had
+  `video` installed, run this once (`plugin update` won't find the new name):
+  `claude plugin marketplace update krrish-skills`, then
+  `claude plugin install creator@krrish-skills`, and restart.
+- Hooks: align the text, spoken and visual hook (text first), and strengthen a flat hook one
+  step at a time (claim, solution, number, proof).
+- New hook library, `video-storytelling/references/hook-library.md`: 11 templates chosen by
+  what you have, ten first-person title openers, and worked examples.
+- The second line (about seconds 4–10): pattern interrupt, curiosity gap, attention anchor.
+- A hook is treated as necessary but not enough: the body and payoff decide whether it spreads.
+- Re-hooks where the subject turns, and a line-by-line pass where each line answers one
+  question and opens the next.
+- `short-form-video` adds a timing map, three layouts and retention-graph fixes;
+  `youtube-long-form` adds title formats, packaging alignment and re-hook placement.
+- Conflicting creator advice was checked against platform pages, published data and blind
+  script comparisons. Changed: trial reels, hashtags, posting frequency, paid boosts, safe
+  zones, hook length and on-screen text. See `plugins/creator/EVIDENCE.md`.
+- Decoded from eight more creator reels, listed in `plugins/creator/README.md`.
+
 ## video 1.0.0
 
 - New plugin with four skills: `video-storytelling` (Triple Hook, Dopamine Loop, Illusion
@@ -15,7 +37,7 @@ claude plugin update <plugin>@krrish-skills   # restart required
   Promise-Proof-Plan openings, CTAs, doubling down from data) and `youtube-channel-strategy`
   (positioning, format, brand, metrics by goal, sponsors).
 - Decoded from seven creator reels and two YouTube trainings, listed with links in
-  `plugins/video/README.md`.
+  `plugins/creator/README.md`.
 
 ## branding 1.2.4
 
