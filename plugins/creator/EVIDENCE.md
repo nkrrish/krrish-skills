@@ -19,6 +19,13 @@ correlational and comes from companies that sell social media tools, so treat it
 | Boosting "hurts your account" | No study shows it. The nearest, 44,027 creators, tracked paid-partnership reels: median organic views -2.8%, and creators without any fell more [10]. | Unproven either way. Don't boost to rescue a weak video. |
 | Three flops shrink the next video's audience | No evidence found. | Dropped as a rule. |
 | Safe zones | 14% top, 35% bottom and 6% sides are widely quoted from Meta's Reels *ads* guide; we could not open that page ourselves. No figures exist for normal reels [11]. | All text between 14% and 65% from the top. |
+| "Study curiosity gaps": how vague should a hook be? | Meta-analysis of 8,977 Upworthy headline tests: clicks peak at medium concreteness. The model says 8.7% of headlines were too vague and 50.9% too concrete [12]. Headlines on a clickbait-heavy site, not video. | Name topic and stake, hide exactly one thing. |
+| "Open loops work because we remember unfinished things" (Zeigarnik) | A 2025 meta-analysis found no memory advantage for unfinished tasks, but a general tendency to resume them [13]. Read as abstract only. Lab tasks, not video. | Keep open loops; close every one; repeat the question before the answer. |
+| "Faster editing holds attention" | The only direct test we found: 242 people, seven edits of one 20-second talking clip. Smooth cuts raised intention to like, overlapping cuts raised intention to keep watching, higher pace lowered it. Benchmark from 50 strong German TikToks: 0.19 / 0.33 / 0.52 cuts a second [14]. Students and acquaintances, stated intentions, one clip. An older TV study found faster edits raised arousal and memory [15] (abstract only). | About one cut every 3 seconds, varied, never faster without a reason. |
+| "Use emotional triggers": which ones? | About 7,000 New York Times articles: one standard deviation more anger +34%, awe +30%, practical value +30%, anxiety +21%, surprise +14%, sadness -16% on the chance of making the most-emailed list [16]. In YouTube ads, amusement, excitement, inspiration and warmth raised sharing [17] (abstract only). | Pick one activating feeling. Anger and worry only with facts and a way out. |
+| "Captions that convert": how long? | 6,126 posts from 168 accounts: 126-800 characters had the best median engagement, but comparing each account with itself, length moved results by 2% at most [18]. The vendor sells a scheduler. | Write what the message needs; work on the first line. |
+| "Comment KEYWORD" vs engagement bait | Instagram said in 2024 it won't recommend content that explicitly asks for engagement, for example commenting a specific word, then clarified that engaging to connect, generate leads or drive conversions is not bait [19]. We read this in press reports and could not open Meta's own page. | Allowed when something real is sent; never "comment YES". |
+| Storytelling persuades | Meta-analyses link being absorbed in a story (caring about a character, picturing the plot) to persuasion [20] (abstracts only). | Supports the existing "character, risk, urgency" step; no rule changed. |
 
 ## Our own test
 
@@ -37,7 +44,7 @@ same idea on six topics. The short one won 16 of 18 verdicts, with 2 ties.
 **Read this honestly:** the new skills did not beat the old ones overall (7 wins, 10 losses, 1 tie).
 They drew level after the fixes, which came from the judges' reasons. The samples are tiny, most
 verdicts were low confidence, in round 3 every verdict went to the script labelled Q, and the
-changes made after round 3 have not been tested. AI judges are not viewers. Retention graphs from
+changes made after round 3, including everything in 1.3.0, have not been tested. AI judges are not viewers. Retention graphs from
 real posts outrank everything on this page.
 
 ## Sources
@@ -53,3 +60,12 @@ real posts outrank everything on this page.
 9. https://buffer.com/resources/instagram-algorithms/ and https://voi.id/en/amp/544834
 10. https://www.ravineo.com/blog/does-boosting-kill-organic-reach
 11. https://www.lilachbullock.com/instagram-reels-safe-zone/
+12. https://pmc.ncbi.nlm.nih.gov/articles/PMC11704130/
+13. https://www.nature.com/articles/s41599-025-05000-w
+14. https://archives.marketing-trends-congress.com/2026/PDF/paper_professor_DOST_HUANG.pdf
+15. https://scholars.cityu.edu.hk/en/publications/the-effects-of-edits-on-arousal-attention-and-memory-for-televisi/
+16. https://faculty.wharton.upenn.edu/wp-content/uploads/2011/11/Virality.pdf
+17. https://www.ama.org/2020/06/11/what-drives-virality-sharing-of-online-digital-content-the-critical-role-of-information-emotion-and-brand-prominence
+18. https://postplanify.com/blog/instagram-caption-length
+19. https://www.socialmediatoday.com/news/instagram-clarifies-advice-single-word-ctas-longer-reels/718151/
+20. https://openaccess.city.ac.uk/id/eprint/6755/1/SSRN-id2033192.pdf

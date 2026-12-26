@@ -1,6 +1,6 @@
 ---
 name: short-form-video
-description: Plan, script, lay out and post vertical short-form video (Instagram Reels, YouTube Shorts, TikTok). Use when making a reel or short, choosing what to post and how often, setting up on-screen text and framing, writing the hook and first seconds, reading the retention graph, A/B testing with trial reels, or deciding what matters and what doesn't for reach.
+description: Plan, script, lay out and post vertical short-form video (Instagram Reels, YouTube Shorts, TikTok). Use when making a reel or short, choosing what to post and how often, setting up on-screen text and framing, setting the editing rhythm, writing the hook and first seconds, reading the retention graph, writing the post caption or a comment-keyword CTA, A/B testing with trial reels, or deciding what matters and what doesn't for reach.
 ---
 
 # Short-form video: Reels and Shorts
@@ -22,7 +22,7 @@ Watch time, likes and sends (people sharing it by DM) are the three signals Inst
 5. **Body: Dopamine Loops.** Stakes → Big Question → Head Fake → Re-hook. Under about 45 seconds there is room for one full loop and one re-hook; chain loops only in longer shorts. Put a **re-hook** wherever the subject turns (cause to fix, rule one to rule two), and never go more than about 25 seconds without one: one sentence that moves from the thing they came for to a second interesting thing in the same topic. Between re-hooks, every line answers one question and opens the next. (A safety warning can stay even if it opens nothing.) Give each list item its own beat of 3–5 seconds: what to do, plus one detail that makes it usable. If three don't fit, cut the setup, not the items. Number the items aloud and on screen. Put one small scene the viewer has lived in the middle ("everyone wants to hug you, and nobody can find your uncle") and pay it off later.
 6. **Familiar topic? Novelty pass.** New reveal → Contrast → Urgency (a clock or a number) → Proof shown on screen. Skip any step the true facts can't supply; a live demonstration counts as proof.
 7. **Payoff** answers the hook's question. Include one line worth repeating to a friend ("Same shopping list, different order"), and say costs as something felt ("seven weeks without selling a coffee").
-8. **CTA after value:** "Follow for more [topic]" or "Comment [KEYWORD] and I'll send you [resource]" (keyword DMs pull comments). Best when it answers the last open question, so it feels like part of the video.
+8. **CTA after value:** "Follow for more [topic]" or "Comment [KEYWORD] and I'll send you [resource]" (keyword DMs pull comments; follow the keyword rules in section 4 so it isn't engagement bait). Best when it answers the last open question, so it feels like part of the video.
 9. **Value type:** make sure at least one of entertainment, education or emotion is obvious.
 10. **Clipped from a long video?** Only if it was designed in: a setup and payoff inside a minute. A long video can't simply be chopped into shorts afterwards.
 
@@ -95,9 +95,20 @@ Keeping visuals in these zones makes content look more professional. Fancy editi
 
 - **Split explainer:** graphics and a headline in the top two thirds, the caption under them, you in a rounded card in the lower part. The card runs under the app's UI, so keep your face above the bottom 18% and all text above 65%. The eyeline rule applies only to the full-frame shots. Cut to full-frame you every few seconds; each cut is a small pattern interrupt.
 - **Proof strip:** a row of 3–5 example thumbnails with their view counts above your head. Enlarge each one as you mention it.
+- **Filling list:** a fixed title on top, every number visible and empty from frame one, a name and one picture card appearing per item. The empty slots are the open loop. Two versions: *teaching* (3–5 items, 3–5 seconds each, the normal rule) or *teaser* (up to 9 names, about a second each, then the keyword CTA for the full guide). The source reel ran nine names in 11 seconds plus a 4-second CTA and had more comments (29.8K) than likes (27.6K). That shows the offer pulls comments, not that the video teaches: use the teaser only when the guide exists and is worth the comment.
 - **Level-up label:** for "same thing, better each time" videos, keep the shot fixed and change only the label above ("basic hook" → "+ bold claim" → "+ proof").
 
-## 2b. Sound
+## 2b. Editing rhythm
+
+Cut for meaning, not for speed. "More cuts hold attention" is not what the one direct test found: faster cutting lowered people's intention to keep watching.
+
+- **Baseline:** about one cut every 3 seconds for a talking video. In 50 strong talking-head TikToks the middle was one every 3 s, slow was one every 5 s, fast one every 2 s. Going faster than every 2 s needs a reason, such as a montage or a rapid list.
+- **Vary it.** Even spacing goes flat. Cut quicker through setup and lists; hold the shot on the proof, the turn and the payoff. After about three shots of the same length, change it (our rule of thumb).
+- **Tighten first.** Remove dead air and false starts so speech flows. In the test, these smooth cuts raised intention to like, at medium pace or faster. A slight audio overlap at the cut raised intention to keep watching, but only at a slow or medium pace.
+- **A pattern interrupt has a job.** Each change of shot, zoom, prop or graphic brings something new: a new fact, an example, a new angle on the same thing. If only the movement is new, cut it. Put them where the retention graph falls or the subject turns, not on a timer.
+- **Mark it in the script:** write each beat's shot count and one word for pace (quick / steady / hold).
+
+## 2c. Sound
 
 Voice first, effects second, music last. Give a sound only to things the viewer sees happen (a cut that travels, a number that locks, a tap), and leave the rest silent. File names lie, so don't pick effects by name: use the `media:video-sound` skill if it is installed (`/plugin install media@krrish-skills`). It finds free CC0 sounds, checks each one with a local listening model, places it on the frame and checks the export. Without it, ask the user to listen to the effects before posting.
 
@@ -114,10 +125,10 @@ Voice first, effects second, music last. Give a sound only to things the viewer 
 
 | Where people leave | Fix |
 | --- | --- |
-| First 3–4 seconds | Text hook, first frame, or the three don't match |
+| First 3–4 seconds (Instagram reports the first 3 as **skip rate**) | Text hook, first frame, or the three don't match |
 | Seconds 4–10 | Second line: add the gap and the anchor |
 | A cliff later on | Put a re-hook just before it |
-| A steady slope | Line-by-line pass: cut lines that open no question |
+| A steady slope | Line-by-line pass: cut lines that open no question. Then check the rhythm: same shot length throughout? |
 | Just before the end | The payoff came too early or the CTA started too soon |
 
 ## 4. Posting: what matters, what doesn't, what hurts
@@ -140,12 +151,31 @@ Voice first, effects second, music last. Give a sound only to things the viewer 
 | Hashtags | Doesn't matter for reach | They help search. Use up to 5 specific ones (Instagram's cap), no generic #reels or #explore. |
 | "Promote post" / paid boost | Unproven either way | One source creator says it kills organic reach; no good evidence shows that. Don't boost to rescue a weak video. |
 
+### Post caption (the text under the video)
+
+The video earns the view; the caption gets found, adds what didn't fit, and asks for one action.
+
+1. **First line = a second hook.** Only the start shows before "…more" (about 125 characters in the feed; check the Reels view on your phone). Add a reason or a detail the video left out. Don't repeat the text hook.
+2. **Middle = the useful part.** The steps, the list, the source or the exception, so it is worth saving. Say the topic in the words people would type, in normal sentences: Instagram search reads captions. No keyword stuffing.
+3. **Last line = one action**, the same one the video asks for, with the same keyword.
+4. **Length: whatever the message needs.** Across accounts, 126–800 characters did best, but comparing each account with itself, length moved results by 2% at most. Don't pad.
+
+### Comment-keyword CTA rules
+
+Instagram said in 2024 that it won't recommend posts that push for engagement, and gave "comment a specific word" as an example. It also said that genuinely engaging in comments and DMs to generate leads is not bait. So a keyword CTA is fine when the comment gets the viewer something real, and risky when it only raises the count.
+
+- Say exactly what they get ("the 9-point checklist as a PDF"), and send it.
+- One keyword, spelled the same in the voice, on screen, in the caption and in the automation. Comment it yourself before posting.
+- Accept near misses: people type "stry", "Story" and "story!".
+- Never "comment YES if you agree". With nothing to send, ask for a save, or a send to one specific person.
+- Don't judge the video by comments when you paid for them with a freebie: judge by watch time and sends.
+
 ## Workflow
 
 1. Get topic, viewer, platform, and a viral reference format if the user has one. If not, name the template or layout you used as the format. Mark any fact the user must supply as `[USER: …]`; never fill it in.
-2. Write the script in the output format below, with on-screen text and zone placement per beat.
+2. Write the script in the output format below, with on-screen text, zone placement and pace per beat.
 3. Write 5 versions (vary hook first).
-4. Give the posting plan: trial versions, winner to main feed, repost date one month out.
+4. Write the post caption, then the posting plan: trial versions, winner to main feed, repost date one month out.
 5. Run the checklist.
 
 ## Output format
@@ -153,7 +183,8 @@ Voice first, effects second, music last. Give a sound only to things the viewer 
 ```
 PLATFORM / LENGTH / VIEWER / E / FORMAT BORROWED FROM
 TEXT HOOK / SPOKEN HOOK / FIRST FRAME
-BEAT | TIME | VOICEOVER | ON-SCREEN TEXT (zone) | VISUAL (zone)
+BEAT | TIME | VOICEOVER | ON-SCREEN TEXT (zone) | VISUAL (zone) | SHOTS + PACE
+POST CAPTION: first line / middle / one action
 VERSIONS: V1..V5 – what changes
 POSTING PLAN: trials, winner, repost date, CTA keyword
 USER TO SUPPLY: facts, numbers and proof still missing
@@ -172,7 +203,11 @@ USER TO SUPPLY: facts, numbers and proof still missing
 - [ ] Payoff answers the hook's question
 - [ ] All text between 14% and 65% from the top; nothing at the right edge or bottom
 - [ ] Every effect matches something on screen, was listened to or checked by `video-sound`, and never covers the voice
-- [ ] One E is obvious
+- [ ] One E is obvious, and you can name the feeling you want at the payoff
+- [ ] Shot lengths vary; the proof and the payoff are held; no cut is there only for movement
+- [ ] Post caption adds something the video doesn't say, and names the topic in plain search words
+- [ ] Any comment keyword is identical everywhere and delivers something real
+- [ ] Watched the export once on mute only for spelling, alignment and leftover text from another version
 - [ ] CTA after the value
 - [ ] 5 versions planned; at most 5 specific hashtags, no boosting a weak video, no waiting for the "right" time
 - [ ] You can name the person a viewer would send this to

@@ -1,12 +1,12 @@
 # creator — hooks, story loops and posting rules
 
-Four skills for videos that hold watch time, decoded from fifteen creator reels and two long
+Four skills for videos that hold watch time, decoded from sixteen creator reels and two long
 YouTube trainings on hooks, storytelling, packaging, posting and channel strategy.
 
 | Skill | Use it for |
 | --- | --- |
-| `video-storytelling` | Hooks (Triple Hook, text/voice/picture alignment, the hook ladder), the second line, re-hooks, story structure (Dopamine Loop), making boring topics feel new, keeping the packaging's promise. Includes a hook library with templates and worked examples. Platform-neutral core. |
-| `short-form-video` | Instagram Reels, YouTube Shorts, TikTok: script, timing map, 9:16 safe zones, reading the retention graph, trial reels, what to do and avoid when posting. |
+| `video-storytelling` | Hooks (Triple Hook, text/voice/picture alignment, the hook ladder), the second line, re-hooks, story structure (Dopamine Loop), choosing the feeling to aim for, making boring topics feel new, keeping the packaging's promise. Includes a hook library with templates and worked examples. Platform-neutral core. |
+| `short-form-video` | Instagram Reels, YouTube Shorts, TikTok: script, timing map, 9:16 safe zones, editing rhythm, reading the retention graph, post captions and comment-keyword CTAs, trial reels, what to do and avoid when posting. |
 | `youtube-long-form` | One 16:9 video from idea to next decision: demand research, title and thumbnail formats, Promise-Proof-Plan opening, sections as loops, CTAs that give, doubling down from data. |
 | `youtube-channel-strategy` | The channel as a whole: whether to start, positioning, format, brand, metrics by goal, sponsors and CPM pricing. |
 
@@ -56,6 +56,7 @@ or paste a `SKILL.md` body into its system prompt or `AGENTS.md`.
 - Seo Brothers: one hook in five strengths – https://www.instagram.com/share/EN5eM589M
 - Marie (mp__west): templates that win across niches – https://www.instagram.com/share/QHgw-CPWw
 - Adam Kelada: seven hooks – https://www.instagram.com/share/FSB_c1D57
+- Aryaman Mahajan (ig.aryaman): nine things to study – https://www.instagram.com/reel/DgMyYqWT9Tx/ (it only names the topics; the rules come from the research in EVIDENCE.md)
 
 Where creators disagreed or a claim looked shaky, we checked it and recorded the decision in
 [EVIDENCE.md](EVIDENCE.md). The "where people leave → fix" tables are our own synthesis.
