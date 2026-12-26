@@ -7,6 +7,16 @@ claude plugin marketplace update krrish-skills
 claude plugin update <plugin>@krrish-skills   # restart required
 ```
 
+## creator 1.3.0
+
+- `short-form-video`: editing rhythm (a cut about every 3 seconds, varied, each change with a job),
+  a post-caption recipe, rules that keep a "comment KEYWORD" CTA from being engagement bait, the
+  filling-list layout, and a last look for typos and leftover text.
+- `video-storytelling`: how much a hook should hide, why every open loop must close, and a table
+  for choosing the feeling to aim for.
+- `EVIDENCE.md` covers all nine topics in the source reel, and says which studies were read only
+  as abstracts. These rules have not been through the blind script test.
+
 ## creator 1.2.0
 
 - `short-form-video` and `youtube-long-form` have a short sound step that hands over to

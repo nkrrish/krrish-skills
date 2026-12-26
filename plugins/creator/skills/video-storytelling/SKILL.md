@@ -31,9 +31,19 @@ Do these three in order. Missing any one makes people scroll.
 
 **Find a fresh turn, then cut it short.** Between two versions of the same idea, the shorter one wins; but a fresh idea beats a short cliché. In a short, aim for about 10 spoken words. Say the surprise early; don't narrate what the picture already shows; don't give the answer away. "Writing a CV? Delete your job duties." beats "When you're writing a CV, it feels safe to list everything you were responsible for, but those job duties are what you should delete." The three steps can share a sentence, and the text hook can carry one of them.
 
+**How much to hide.** Curiosity needs a gap with edges: say the topic and what's at stake, and hide exactly one thing (the cause, the number, the name or the outcome).
+
+- Too vague: "This changed everything." Nobody can tell what's missing.
+- Too specific: "Our reel flopped because the first line had no topic." Nothing is left to watch for.
+- Right: "Our best reel flopped, and the reason was in the first four words."
+
+In thousands of headline tests, clicks were best in the middle, and giving away too much was the more common mistake (headlines, not videos, so treat it as a lean).
+
 **Self-test:** read the first 1–2 sentences alone. Is the topic clear at once? Is there a reason to lean in? Is there a turn that surprises?
 
 **Add an open loop** that only pays off later: "step 3 is the one that really hooks them", "the last one is the craziest", "it gets increasingly more niche".
+
+**Close every loop you open.** The popular reason given for open loops, that people remember unfinished things better, didn't hold up when the studies were pooled. What did hold up is that people want to *finish* what was interrupted. So a loop keeps someone watching now; it doesn't keep the question in their head. Repeat the open question in a few words just before you answer it, and keep to two open at once at most (our rule of thumb).
 
 ### Align the three hooks
 
@@ -121,6 +131,24 @@ The topic doesn't need to be exciting; it needs to feel new. Skip any step the t
 
 Every video that spreads carries at least one of the **three E's**: entertainment, education, emotion. Name which one before writing.
 
+### Pick the feeling
+
+"Emotion" is too loose to write to. Choose one feeling for the payoff and write the sentence you want the viewer to think. Strong, activating feelings get shared; quiet ones mostly don't.
+
+| Feeling | The viewer thinks | Get it with | Effect on sharing* |
+| --- | --- | --- | --- |
+| Awe | "I didn't know that was possible" | Scale, skill or a result shown, not described | +30% |
+| Useful relief | "I need to keep this" | One fix they can use today | +30% |
+| Surprise | "Wait, what?" | A true turn against what they expected | +14% |
+| Amusement, warmth | "This is so us" | A small scene they have lived | Raised sharing in video ads; no comparable figure |
+| Anger | "That's not right" | A real unfairness with proof | +34% |
+| Worry | "Is that me?" | A real risk, plus the check or fix | +21% |
+| Sadness | "Poor them" | Avoid ending here; turn it to hope or action | -16% |
+
+*Change in the chance of a New York Times article making the most-emailed list when it had clearly more of that feeling (one standard deviation). Articles from 2008, not reels: use the order, not the numbers.
+
+Anger and worry travel, but they spend trust. Use them only when the facts carry them, and always give the way out. Match pace and sound to the feeling: hold the shot for awe, cut quicker for amusement.
+
 ## 6. Keep the packaging's promise
 
 The hook is the second half of a promise the title and thumbnail (or the first frame) already made. The goal is a satisfied viewer: one who got what they clicked for, then more.
@@ -147,7 +175,7 @@ To review a script that loses viewers, find where they leave: in the first 3–4
 ## Output format
 
 ```
-TOPIC / VIEWER / VALUE TYPE (E) / FORMAT BORROWED FROM
+TOPIC / VIEWER / VALUE TYPE (E) + FEELING / FORMAT BORROWED FROM
 HOOK      Context: … | Lean: … | Snapback: … | Open loop: …
           Text: … | Voice: … | Picture: …
 LINE 2    Interrupt: … | Curiosity gap: … | Anchor: …
@@ -165,12 +193,13 @@ ON-SCREEN TEXT per beat
 - [ ] The hook has a lean and a snapback, not just a topic
 - [ ] Text, voice and picture say the same thing, and each works alone
 - [ ] The line right after the hook has a new fact, a curiosity gap and an anchor
-- [ ] An open loop holds people to the end
+- [ ] An open loop holds people to the end, and every loop opened is closed
+- [ ] The hook names the topic and the stake and hides exactly one thing
 - [ ] A re-hook lands at every turn (at least every ~25 seconds in a short), and no line is a dead end
 - [ ] Every number, test and stake in the script is true
 - [ ] Each loop has stakes, a question and a head fake, and re-hooks into the next (the last one ends in the payoff; a short may only have one loop)
 - [ ] The payoff answers the hook's question
-- [ ] At least one E is obvious
+- [ ] At least one E is obvious, and one feeling is chosen for the payoff
 - [ ] CTA comes after the value
 
 For platform-specific production and posting rules, use the `short-form-video` or `youtube-long-form` skill if available.
